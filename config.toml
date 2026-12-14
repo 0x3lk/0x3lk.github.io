@@ -6,6 +6,7 @@ defaultContentLanguage = "en"
 
 enableRobotsTXT = true
 canonifyURLs = true
+disableKinds = ["taxonomy", "term"]
 
 summaryLength = 70
 
@@ -34,7 +35,8 @@ term = ["HTML"]
   posts = "posts"
   showPostsLink = true
 
-  showTags = true
+  showTags = false
+  tagsInArticlePreview = false
   showRss = true
   articleSummary = true
 

@@ -2,13 +2,6 @@
 title: "Using Software Breakpoints to Break Internal Security Mechanisms"
 date: 2025-11-17
 description: "How a single byte (0xCC) placed at the right location can intercept, redirect, and neutralize internal Windows security mechanisms at runtime, using AMSI as a case study."
-tags:
-  - red-team
-  - malware-development
-  - evasion
-  - windows-internals
-  - amsi
-  - software-breakpoints
 image: /images/amsi-bypass/amsi.jpg
 ---
 

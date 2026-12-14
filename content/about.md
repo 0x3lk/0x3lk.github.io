@@ -6,16 +6,7 @@ comments: false
 nosearch: false
 ---
 
-I mainly work on:
-
-- **Pentesting**
-- **Red Team** (Malware Development, AV/EDR Evasion)
-- **Kernel Exploitation**
-- **Reverse Engineering & Vulnerability Hunting**
-
-Apprentice @ **Orange Cyberdefense**.
-
-Always open to discussing **Offensive Security**.
+*a random offsec guy..., Hacker & Security Researcher @OrangeCyberdefense*
 
 <br>
 

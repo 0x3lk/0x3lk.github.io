@@ -2,13 +2,6 @@
 title: "The Probability of Root: Designing a Kernel UAF"
 date: 2026-06-10
 description: "A refcount bug hidden in a cross-fd snapshot driver...from driver design to root shell."
-tags:
-  - ctf
-  - kernel-exploit
-  - linux
-  - uaf
-  - heap
-  - pwn
 image: /images/xsskernel/berserk.jpg
 ---
 
