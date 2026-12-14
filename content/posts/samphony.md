@@ -159,6 +159,12 @@ The PoC then writes the mapped blobs into a single `dump.enc` container, you sho
 
 Here is an example of an alert when we try to write the hives directly to disk.
 
+PoC in the latest windows (Thanks @azoxlpf for screenshots xD).
+
+![PoC in the latest Windows](/images/samphony/dump_in_windows.png)
+
+![PoC in the latest Windows](/images/samphony/dump_in_windows2.png)
+
 
 ### OPSEC
 
