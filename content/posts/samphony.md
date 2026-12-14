@@ -36,7 +36,7 @@ Some regex on command-line arguments (4688/EDR process creation) also works to d
 
 Well, this will be blocked directly. There are obfuscation techniques that can bypass it, but I can't guarantee you'll do it without a high or critical alert.
 
-There's also our goat Aurelien Chalot, who talked about task decorrelation and how to apply it to do this with maximum OPSEC: https://sensepost.com/blog/2024/dumping-lsa-secrets-a-story-about-task-decorrelation/
+There's also our goat Aurelien Chalot (@Defte_), who talked about task decorrelation and how to apply it to do this with maximum OPSEC: https://sensepost.com/blog/2024/dumping-lsa-secrets-a-story-about-task-decorrelation/
 
 If you want to talk more about this, or if you have an idea I missed, ping me. I'll be happy to discuss.
 
@@ -174,6 +174,6 @@ OPSEC sauce check: this was tested against **three top commercial EDRs**. No ale
 
 Can we call it new? It's new in offensive use, I didn't find a public tool doing exactly this. If you already have one, credits to you ^^.
 
-Me, @azoxlpf, and @Deff and other coworkers from OrangeCyberdefense, discussed this SAMphony today. @azoxlpf is cooking a nxc module for this. Stay tuned :)
+Me, @azoxlpf, and @Defte_ and other coworkers from OrangeCyberdefense, discussed this SAMphony today. @azoxlpf is cooking a nxc module for this. Stay tuned :)
 
 0x3lk
